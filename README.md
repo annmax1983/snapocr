@@ -23,7 +23,7 @@ Select any area of a webpage and extract the text in it with one click. OCR runs
 
 ## Free vs Pro
 
-| Feature | Free | Pro ($14.99 lifetime) |
+| Feature | Free | Pro |
 | --- | --- | --- |
 | Daily captures | 20 / day, resets at midnight | Unlimited |
 | Offline recognition (EN / 简体中文) | ✅ | ✅ |

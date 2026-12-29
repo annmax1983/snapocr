@@ -23,7 +23,7 @@ Selecciona cualquier zona de una página web y extrae el texto con un clic. El O
 
 ## Gratis vs Pro
 
-| Función | Free | Pro ($14.99 de por vida) |
+| Función | Free | Pro |
 | --- | --- | --- |
 | Capturas por día | 20 al día, se reinicia a medianoche | Ilimitadas |
 | Reconocimiento sin conexión (EN / 简体中文) | ✅ | ✅ |

@@ -23,7 +23,7 @@ Markieren Sie einen beliebigen Bereich einer Webseite und extrahieren Sie den Te
 
 ## Kostenlos vs Pro
 
-| Funktion | Free | Pro ($14.99 lebenslang) |
+| Funktion | Free | Pro |
 | --- | --- | --- |
 | Aufnahmen pro Tag | 20/Tag, Reset um Mitternacht | Unbegrenzt |
 | Offline-Erkennung (EN / 简体中文) | ✅ | ✅ |

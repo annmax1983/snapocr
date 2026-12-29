@@ -23,7 +23,7 @@ Sélectionnez n'importe quelle zone d'une page web et extrayez son texte en un c
 
 ## Gratuit vs Pro
 
-| Fonctionnalité | Free | Pro ($14.99 à vie) |
+| Fonctionnalité | Free | Pro |
 | --- | --- | --- |
 | Captures par jour | 20/jour, réinitialisation à minuit | Illimitées |
 | Reconnaissance hors ligne (EN / 简体中文) | ✅ | ✅ |
